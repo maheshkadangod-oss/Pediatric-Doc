@@ -1,5 +1,7 @@
 # Image and video prompts
 
+> Update: the site is now for Dr. Roshan Snehith (male). IMG-01, IMG-02 and VID-02 showed a woman doctor and were removed. Don't generate AI images of him. Use real photos of him, or images with no doctor's face (hands, wards, toys).
+
 Save each file in an `assets/` folder next to `index.html`, with the exact filename below. Images now load as .webp (same name, .webp ending). The site swaps the placeholder for your file on its own. No code changes needed.
 
 Works in Google AI Studio (Imagen / Veo), Midjourney, or any image/video tool.
