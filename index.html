@@ -109,7 +109,7 @@ nav.solid{background:rgba(247,243,236,.82);backdrop-filter:blur(16px) saturate(1
 .hero-cta{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
 .arch{position:relative;aspect-ratio:3/4.3;margin-bottom:70px}
 .arch .slot{position:absolute;inset:0;border-radius:999px 999px 6px 6px}
-.arch .slot img{object-position:50% 50%;top:-12%;height:124%}
+.arch .slot img{object-position:57% 40%;top:-6%;height:112%}
 .arch figcaption{position:absolute;left:0;right:0;bottom:-44px;font-size:12.5px;color:var(--ink-3);display:flex;justify-content:space-between}
 .seal{position:absolute;left:-64px;top:20%;width:128px;height:128px;z-index:3;animation:spin 30s linear infinite}
 .seal text{font:500 9.6px var(--sans);letter-spacing:.32em;text-transform:uppercase;fill:var(--ink)}
@@ -385,7 +385,7 @@ footer{background:var(--ink);color:var(--ivory);padding:120px 0 40px;position:re
       <figure class="arch fade">
         <svg class="seal" viewBox="0 0 128 128" aria-hidden="true"><defs><path id="cp" d="M64 64 m-52 0 a52 52 0 1 1 104 0 a52 52 0 1 1 -104 0"/></defs><text><textPath href="#cp">Children only · Calicut · Kottakkal ·</textPath></text></svg>
         <div class="seal-c" aria-hidden="true"><span>R</span></div>
-        <div class="slot"><img src="assets/img-05-hands.webp" alt="Gloved hands placing a small plaster on a teddy bear"><span class="tag">Hero image</span></div>
+        <div class="slot"><img src="assets/dr-roshan-hero.webp" alt="Dr. Roshan Snehith talking with a young girl holding a toy bunny"><span class="tag">Hero image</span></div>
         <figcaption><span>Dr. Roshan Snehith, MCh</span><span>Aster MIMS, Calicut</span></figcaption>
       </figure>
     </div>
@@ -453,7 +453,7 @@ footer{background:var(--ink);color:var(--ivory);padding:120px 0 40px;position:re
         <div class="row fade"><span class="no">v.</span><h3>Emergencies</h3><p>Swallowed or inhaled objects, a blocked bowel, a severe chest infection. Call the hospital first. The team will guide you on the way in.<span class="tags">Foreign body bronchoscopy · Intussusception · Empyema</span></p><span class="go">→</span></div>
       </div>
       <div class="care-img">
-        <div class="slot fade"><img src="assets/img-04-recovery.webp" alt="A parent holding a child's hand on a hospital bed"><span class="tag">Recovery</span></div>
+        <div class="slot fade"><img src="assets/dr-roshan-theatre.webp" alt="Dr. Roshan Snehith in the operating theatre holding keyhole instruments"><span class="tag">Theatre</span></div>
         <blockquote class="fade">"If waiting is safe, I'll tell you. Some conditions settle on their own, and the best operation is sometimes the one we don't do."<cite>On recommending surgery</cite></blockquote>
       </div>
     </div>
@@ -651,7 +651,7 @@ if(scrubMode){const loop=()=>{wCur+=(wTarget-wCur)*.12;if(wv.duration&&Math.abs(
 
 // Hero photo drifts slower than the page
 const heroImg=document.querySelector('.arch .slot img');
-function heroTick(){if(!heroImg||reduce||innerWidth<1025)return;heroImg.style.translate=`0 ${Math.min(innerHeight,scrollY)*.12}px`}
+function heroTick(){if(!heroImg||reduce||innerWidth<1025)return;heroImg.style.translate=`0 ${Math.min(innerHeight,scrollY)*.04}px`}
 
 // Philosophy text lights up word by word as you scroll
 const scrub=document.getElementById('scrub');
